@@ -30,7 +30,7 @@
 <body>
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg container" aria-label="Navegación principal">
-      <!--logo-->
+      <!--NAVBAR-->
       <a class="navbar-brand" href="#top">
         <img src="img/logo_es.svg" alt="elvia studio" height="90">
       </a>
@@ -59,10 +59,55 @@
 
     </nav>
   </header>
-  <main class="container py-5">
-    <h1>Diseño que <span class="font-accent" style="color: var(--color-coral);">enamora</span></h1>
-    <p>Si ves la fuente redondeada y la palabra en manuscrita coral, todo funciona.</p>
-    <div style="height: 150vh"></div>
+  <main>
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+
+          <div class="col-lg-6">
+            <p class="hero-eyebrow" data-i18n="hero.eyebrow">Diseño · Desarrollo web · Fotografía</p>
+
+            <h1 class="hero-title">
+              <span data-i18n="hero.title">Diseño y código que</span>
+              <span class="font-accent" data-i18n="hero.accent">conectan</span>
+            </h1>
+
+            <p class="hero-lead" data-i18n="hero.lead">
+              Diseño identidades, desarrollo sitios web y fotografío productos
+              para marcas que quieren verse y sentirse bien.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+              <a class="btn btn-brand" href="#projects" data-i18n="hero.cta">Ver mi trabajo</a>
+              <a class="btn btn-outline-brand" href="docs/cv.pdf" download data-i18n="hero.cv">Descargar CV</a>
+            </div>
+
+            <ul class="social-list">
+              <li>
+                <a href="https://github.com/laurarobelladacontacto-rgb" target="_blank" rel="noopener noreferrer"
+                  aria-label="GitHub">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/laura-erl" target="_blank" rel="noopener noreferrer"
+                  aria-label="LinkedIn">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <img class="hero-photo" src="img/hero.webp" alt="Retrato de la diseñadora de elvia studio" width="1200"
+                height="1500" fetchpriority="high">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
