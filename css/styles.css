@@ -1,0 +1,16 @@
+/* Conectamos nuestros tokens con las variables de Bootstrap */
+:root {
+  --bs-body-font-family: var(--font-body);
+  --bs-body-bg: var(--color-cream);
+  --bs-body-color: var(--color-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Clase para los acentos manuscritos */
+.font-accent {
+  font-family: var(--font-accent);
+  font-weight: 400;
+}

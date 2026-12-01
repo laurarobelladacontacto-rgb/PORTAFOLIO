@@ -1,0 +1,30 @@
+:root {
+  /* Colores de marca */
+  --color-yellow: #EDC61A;
+  --color-orange: #ED820D;
+  --color-coral:  #F8514C;
+  --color-blue:   #3464ED;
+
+  /* Versiones suaves para fondos */
+  --color-yellow-soft: #FAF0BC;
+  --color-orange-soft: #FDE3C6;
+  --color-coral-soft:  #FFE1DF;
+  --color-blue-soft:   #DCE5FD;
+
+  /* Neutros */
+  --color-ink:   #1F1B2E;
+  --color-cream: #FFF8EC;
+  --color-white: #FFFFFF;
+
+  /* Tipografías */
+  --font-body:   "Fredoka", system-ui, sans-serif;
+  --font-accent: "Borel", cursive;
+
+  /* Formas (tus referencias usan mucho el redondeado) */
+  --radius-card: 24px;
+  --radius-pill: 999px;
+
+  /* Sombra suave y transición base */
+  --shadow-soft: 0 8px 24px rgba(31, 27, 46, 0.10);
+  --transition:  0.25s ease;
+}
