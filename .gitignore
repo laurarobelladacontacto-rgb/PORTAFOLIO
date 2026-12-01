@@ -25,5 +25,4 @@ dist-ssr
 
 node_modules/
 Thumbs.db
-.DS_Store
 .qodo/

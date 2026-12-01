@@ -1,94 +1,108 @@
 /* Conectamos nuestros tokens con las variables de Bootstrap */
 :root {
-  --bs-body-font-family: var(--font-body);
-  --bs-body-bg: var(--color-cream);
-  --bs-body-color: var(--color-ink);
+    --bs-body-font-family: var(--font-body);
+    --bs-body-bg: var(--color-cream);
+    --bs-body-color: var(--color-ink);
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 600;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 600;
 }
 
 /* Clase para los acentos manuscritos */
 .font-accent {
-  font-family: var(--font-accent);
-  font-weight: 400;
+    font-family: var(--font-accent);
+    font-weight: 400;
 }
 
 /* ---------- Scroll suave ---------- */
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem; /* evita que la barra fija tape el título de la sección */
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    /* evita que la barra fija tape el título de la sección */
 }
 
 /* ---------- Navbar ---------- */
 .site-header {
-  background: rgba(255, 248, 236, 0.85);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(31, 27, 46, 0.08);
+    background: rgba(255, 248, 236, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(31, 27, 46, 0.08);
 }
 
 .navbar {
-  --bs-navbar-brand-color: var(--color-ink);
-  --bs-navbar-brand-hover-color: var(--color-ink);
-  --bs-navbar-color: var(--color-ink);
-  --bs-navbar-hover-color: var(--color-blue);
-  --bs-navbar-active-color: var(--color-blue);
+    --bs-navbar-brand-color: var(--color-ink);
+    --bs-navbar-brand-hover-color: var(--color-ink);
+    --bs-navbar-color: var(--color-ink);
+    --bs-navbar-hover-color: var(--color-blue);
+    --bs-navbar-active-color: var(--color-blue);
 }
 
 .navbar-brand {
-  font-weight: 700;
-  font-size: 1.5rem;
+    font-weight: 700;
+    font-size: 1.5rem;
 }
 
 .navbar-brand .font-accent {
-  color: var(--color-coral);
+    color: var(--color-coral);
 }
 
 .nav-link {
-  font-weight: 500;
-  transition: color var(--transition);
+    font-size: 1.25rem;/* 18px */
+    font-weight: 500;
+    transition: color var(--transition);
+}
+
+
+.navbar-brand img {
+    height: 4 rem;
+    width: auto;
+    /* conserva la proporción del logo */
 }
 
 /* ---------- Botón principal (píldora) ---------- */
 .btn-brand {
-  background: var(--color-orange);
-  color: var(--color-ink);
-  font-weight: 600;
-  border: 0;
-  border-radius: var(--radius-pill);
-  padding: 0.55rem 1.4rem;
-  transition: transform var(--transition), background var(--transition);
+     background: var(--color-blue);
+  color: var(--color-white);
+    font-weight: 600;
+    border: 0;
+    border-radius: var(--radius-pill);
+    padding: 0.55rem 1.4rem;
+    transition: transform var(--transition), background var(--transition);
 }
 
 .btn-brand:hover,
 .btn-brand:focus-visible {
-  background: var(--color-yellow);
-  color: var(--color-ink);
+  background: var(--color-coral);
+  color: var(--color-white);
   transform: translateY(-2px);
 }
 
 /* ---------- Selector de idioma ---------- */
 .lang-switch {
-  display: inline-flex;
-  background: var(--color-white);
-  border-radius: var(--radius-pill);
-  padding: 4px;
-  box-shadow: inset 0 0 0 1px rgba(31, 27, 46, 0.1);
+    display: inline-flex;
+    background: var(--color-white);
+    border-radius: var(--radius-pill);
+    padding: 4px;
+    box-shadow: inset 0 0 0 1px rgba(31, 27, 46, 0.1);
 }
 
 .lang-btn {
-  border: 0;
-  background: transparent;
-  color: var(--color-ink);
-  font-weight: 600;
-  font-size: 0.875rem;
-  padding: 0.25rem 0.8rem;
-  border-radius: var(--radius-pill);
-  transition: background var(--transition), color var(--transition);
+    border: 0;
+    background: transparent;
+    color: var(--color-ink);
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.8rem;
+    border-radius: var(--radius-pill);
+    transition: background var(--transition), color var(--transition);
 }
 
 .lang-btn.is-active {
-  background: var(--color-blue);
-  color: var(--color-white);
+  background: var(--color-coral);
+  color: var(--color-ink);
 }
