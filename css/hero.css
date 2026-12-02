@@ -7,10 +7,17 @@
   overflow-x: clip; /* evita scroll horizontal por los círculos decorativos */
 }
 
-/* El texto queda por encima de los círculos decorativos */
-.hero-texto {
-  position: relative;
-  z-index: 1;
+
+.hero-texto .d-flex{
+  justify-content: flex-end;
+   /* Alinea los botones a la derecha */
+   max-width: 32rem;
+}
+
+/* Alinea los iconos sociales hacia la derecha */
+.hero-texto .social-list {
+  justify-content: flex-end;
+  max-width: 32rem;
 }
 
 .hero-eyebrow {
