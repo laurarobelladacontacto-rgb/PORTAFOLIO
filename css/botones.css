@@ -1,0 +1,40 @@
+/* ============================================
+   BOTONES: se usan en todo el sitio
+   ============================================ */
+
+/* Botón principal (píldora azul) */
+.btn-brand {
+  background: var(--color-blue);
+  color: var(--color-white);
+  font-weight: 600;
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: 0.55rem 1.4rem;
+  transition: transform var(--transition), background var(--transition);
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible {
+  background: var(--color-coral);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* Botón secundario (con borde) */
+.btn-outline-brand {
+  background: transparent;
+  color: var(--color-ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1.4rem;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:focus-visible {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  transform: translateY(-2px);
+}

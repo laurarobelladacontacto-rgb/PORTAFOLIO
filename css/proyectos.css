@@ -1,0 +1,84 @@
+/* ============================================
+   PROYECTOS: caso de estudio UX/UI
+   (las tarjetas de proyecto viven en base.css)
+   ============================================ */
+
+.caso-ux {
+  margin-top: 4rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: var(--color-peach);
+  border-radius: calc(var(--radius-card) * 1.5);
+}
+
+.caso-ux-titulo {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+/* ---------- Pasos numerados ---------- */
+.pasos {
+  counter-reset: paso;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.pasos li {
+  counter-increment: paso;
+  padding: 1.25rem;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+}
+
+.pasos li::before {
+  content: counter(paso);
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: var(--color-yellow);
+  font-weight: 700;
+}
+
+.pasos h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.pasos p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* ---------- Wireframes ---------- */
+.wireframes {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  margin-bottom: 2rem;
+}
+
+.wireframes figure {
+  margin: 0;
+}
+
+.wireframes img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.wireframes figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+}

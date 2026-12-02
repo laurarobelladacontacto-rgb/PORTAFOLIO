@@ -1,0 +1,35 @@
+/* ============================================
+   SERVICIOS: tarjetas con icono
+   ============================================ */
+
+.servicio {
+  padding: 1.75rem;
+}
+
+.servicio h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.servicio p {
+  margin: 0;
+}
+
+.servicio-icono {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+}
+
+.servicio-icono img {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.servicio--amarillo .servicio-icono { background: var(--color-yellow); }
+.servicio--coral    .servicio-icono { background: var(--color-coral); }
+.servicio--azul     .servicio-icono { background: var(--color-blue-soft); }
+.servicio--naranja  .servicio-icono { background: var(--color-orange); }

@@ -1,0 +1,194 @@
+/* ============================================
+   BASE: reglas globales y componentes compartidos
+   ============================================ */
+
+/* Conectamos nuestros tokens con las variables de Bootstrap */
+:root {
+  --bs-body-font-family: var(--font-body);
+  --bs-body-bg: var(--color-cream);
+  --bs-body-color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* evita que la barra fija tape el título de la sección */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Acentos manuscritos (Borel) */
+.font-accent {
+  font-family: var(--font-accent);
+  font-weight: 400;
+}
+
+/* ---------- Encabezado de sección ---------- */
+.seccion {
+  padding: 4rem 0;
+}
+
+.seccion-etiqueta {
+  display: inline-block;
+  background: var(--color-yellow-soft);
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.seccion-titulo {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.seccion-intro {
+  max-width: 40rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Tarjeta (servicios, proyectos y diseño) ---------- */
+.tarjeta {
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition);
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta-imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--color-peach);
+}
+
+.tarjeta-cuerpo {
+  padding: 1.5rem;
+}
+
+.tarjeta-cuerpo h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.tarjeta-categoria {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-blue);
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- Etiquetas (chips) ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.chips li {
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: var(--color-yellow-soft);
+}
+
+.chips li:nth-child(3n + 2) { background: var(--color-coral-soft); }
+.chips li:nth-child(3n + 3) { background: var(--color-blue-soft); }
+
+/* ---------- Enlaces de tarjeta ---------- */
+.enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.enlace-flecha {
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.enlace-flecha::after {
+  content: " →";
+}
+
+.enlace-flecha:hover,
+.enlace-flecha:focus-visible {
+  color: var(--color-blue);
+}
+
+/* ---------- Redes (hero, contacto y footer) ---------- */
+.social-list {
+  display: flex;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.social-list a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--color-white);
+  box-shadow: var(--shadow-soft);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.social-list a:hover,
+.social-list a:focus-visible {
+  background: var(--color-yellow-soft);
+  transform: translateY(-3px);
+}
+
+/* ---------- Animación de entrada al hacer scroll ----------
+   Solo se oculta si JavaScript está activo (clase "js" en <html>),
+   así, si el JS falla, el contenido igual se ve. */
+.js .revelar {
+  opacity: 0;
+  translate: 0 1.25rem;
+  transition: opacity 0.6s ease, translate 0.6s ease, transform var(--transition);
+  transition-delay: var(--retraso, 0s);
+}
+
+.js .revelar.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Respeta a quienes tienen activado "reducir movimiento" */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .revelar {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+
+  .tarjeta:hover,
+  .social-list a:hover {
+    transform: none;
+  }
+}

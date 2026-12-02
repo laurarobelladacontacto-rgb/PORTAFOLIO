@@ -1,0 +1,20 @@
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.footer {
+  padding: 2rem 0;
+  border-top: 1px solid rgba(31, 27, 46, 0.1);
+}
+
+.footer-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer p {
+  margin: 0;
+}
