@@ -8,35 +8,43 @@
   padding: clamp(1.5rem, 4vw, 3rem);
 }
 
-/* ---------- Foto ---------- */
+/* ---------- Foto y tarjeta ---------- */
 .sobre-mi-foto {
   position: relative;
   isolation: isolate;
-  max-width: 22rem;
+  max-width: 100%;
   margin-inline: auto;
+  
+  /* Fondo y estilos de la tarjeta */
+  background-color: #f8524c44;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  padding: 0.5rem;
 }
 
-/* Círculo naranja detrás de la foto */
+/* Círculo naranja (Capa intermedia) */
 .sobre-mi-foto::before {
   content: "";
   position: absolute;
-  z-index: -1;
   top: -8%;
   left: -10%;
-  width: 55%;
+  width: 65%;
   aspect-ratio: 1;
-  background: var(--color-orange);
+  background: #ed810dce;
   border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
 }
 
+/* Imagen del isotipo (Capa superior) */
 .sobre-mi-foto img {
+  position: relative;
+  z-index: 2;
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--radius-card);
-  box-shadow: var(--shadow-soft);
+  object-fit: contain;
 }
 
 /* ---------- Texto ---------- */
@@ -58,7 +66,10 @@
   color: var(--color-orange);
   margin-bottom: 1rem;
 }
-
+.sobre-mi-texto {
+  font-size: 1.125rem; 
+  line-height: 1.6;
+}
 .sobre-mi-firma {
   font-size: 2rem;
   line-height: 1;
@@ -73,9 +84,10 @@
 }
 
 .herramientas-titulo {
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
+  color: var(--color-orange);
 }
 
 .herramientas-lista {
@@ -108,10 +120,10 @@
 }
 
 /* Los colores se repiten en ciclo de 4 */
-.herramientas-lista li:nth-child(4n + 1) .herramientas-icono { background: var(--color-yellow); }
+.herramientas-lista li:nth-child(4n + 1) .herramientas-icono { background: var(--color-yellow-soft); }
 .herramientas-lista li:nth-child(4n + 2) .herramientas-icono { background: var(--color-coral-soft); }
 .herramientas-lista li:nth-child(4n + 3) .herramientas-icono { background: var(--color-blue-soft); }
-.herramientas-lista li:nth-child(4n + 4) .herramientas-icono { background: var(--color-orange); }
+.herramientas-lista li:nth-child(4n + 4) .herramientas-icono { background: var(--color-orange-soft); }
 
 /* En pantallas menores a 992px la línea pasa de vertical a horizontal */
 @media (max-width: 991.98px) {
