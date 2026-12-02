@@ -244,3 +244,132 @@ html {
     border-radius: 50% 50% var(--radius-card) var(--radius-card) / 40% 40% var(--radius-card) var(--radius-card);
     box-shadow: var(--shadow-soft);
 }
+
+/* ---------- Secciones ---------- */
+.section {
+  padding: 4rem 0;
+}
+
+/* ---------- Sobre mí ---------- */
+.about-panel {
+  background: var(--color-peach);
+  border-radius: calc(var(--radius-card) * 1.5);
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.about-visual {
+  position: relative;
+  isolation: isolate;
+  max-width: 22rem;
+  margin-inline: auto;
+}
+
+/* Círculo naranja detrás de la foto */
+.about-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -8%;
+  left: -10%;
+  width: 55%;
+  aspect-ratio: 1;
+  background: var(--color-orange);
+  border-radius: 50%;
+}
+
+.about-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0.25rem;
+}
+
+.about-title .font-accent {
+  color: var(--color-coral);
+  font-size: 1.2em;
+}
+
+.about-role {
+  font-size: 1.50rem;
+  font-weight: 700;
+  color: #ED820D;
+  margin-bottom: 1rem;
+}
+
+.about-signature {
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-coral);
+  margin: 2.5rem 0 0;
+}
+
+/* Lista de herramientas con línea divisoria */
+.about-tools {
+  padding-left: 1.75rem;
+  border-left: 2px solid rgba(31, 27, 46, 0.15);
+}
+
+.about-tools-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.tool-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tool-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+}
+
+.tool-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+}
+
+.tool-icon img {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.tool-list li:nth-child(4n + 1) .tool-icon { background: var(--color-yellow); }
+.tool-list li:nth-child(4n + 2) .tool-icon { background: var(--color-coral-soft); }
+.tool-list li:nth-child(4n + 3) .tool-icon { background: var(--color-blue-soft); }
+.tool-list li:nth-child(4n + 4) .tool-icon { background: var(--color-orange); }
+
+.about-more {
+  font-size: 0.875rem;
+  margin: 1.25rem 0 0;
+}
+
+/* En pantallas menores a 992px la línea pasa de vertical a horizontal */
+@media (max-width: 991.98px) {
+  .about-tools {
+    padding-left: 0;
+    padding-top: 1.5rem;
+    border-left: 0;
+    border-top: 2px solid rgba(31, 27, 46, 0.15);
+  }
+}
