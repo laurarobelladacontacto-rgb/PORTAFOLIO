@@ -90,7 +90,7 @@
   aspect-ratio: var(--ratio);
   object-fit: cover;
   object-position: center bottom;
-  background: var(--color-coral-soft); /* rosa visible donde el PNG es transparente */
+  background: #f8524c44;
   border-radius: 50% 50% var(--radius-card) var(--radius-card) / 40% 40% var(--radius-card) var(--radius-card);
   box-shadow: var(--shadow-soft);
 }
