@@ -39,17 +39,18 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1rem;
 }
 /* Título de sección: la última palabra va en manuscrita */
-.seccion-titulo {
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 700;
-  line-height: 1.1;
-  margin-bottom: 2rem;
-}
-
+/* Acento del título de sección: toma el color de la variable --acento */
 .seccion-titulo .font-accent {
-  color: var(--color-blue);
+  color: var(--acento, var(--color-blue)); /* azul si la sección no define otro */
   font-size: 1.15em;
 }
+
+/* Un color por sección */
+.seccion--azul    { --acento: var(--color-blue); }
+.seccion--coral   { --acento: var(--color-coral); }
+.seccion--naranja { --acento: var(--color-orange); }
+
+.seccion--amarillo { --acento: color-mix(in srgb, var(--color-yellow) 80%, var(--color-ink)); }
 .seccion-intro {
   max-width: 40rem;
   margin-bottom: 2.5rem;
