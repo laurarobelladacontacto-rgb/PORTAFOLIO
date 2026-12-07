@@ -49,11 +49,14 @@ h1, h2, h3, h4, h5, h6 {
 .seccion--azul    { --acento: var(--color-blue); }
 .seccion--coral   { --acento: var(--color-coral); }
 .seccion--naranja { --acento: var(--color-orange); }
-
 .seccion--amarillo { --acento: color-mix(in srgb, var(--color-yellow) 80%, var(--color-ink)); }
+
+
 .seccion-intro {
   max-width: 40rem;
   margin-bottom: 2.5rem;
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.6;
 }
 
 /* ---------- Tarjeta (servicios, proyectos y diseño) ---------- */
@@ -90,7 +93,7 @@ h1, h2, h3, h4, h5, h6 {
 .tarjeta-categoria {
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--color-blue);
+  color: color-mix(in srgb, var(--acento, var(--color-blue)) 80%, var(--color-ink));
   margin-bottom: 0.25rem;
 }
 

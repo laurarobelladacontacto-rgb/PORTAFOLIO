@@ -82,3 +82,12 @@
   font-size: 0.9rem;
   text-align: center;
 }
+
+/* Imagen de portada del proyecto: misma proporción en todas las tarjetas */
+.tarjeta-imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top; /* muestra la parte superior de la captura */
+}
