@@ -280,7 +280,7 @@
               <img class="tarjeta-imagen" src="img/ceramicafesc_inicio.jpg"
                 alt="Página de inicio del sitio del Taller de Cerámica" width="800" height="500" loading="lazy">
               <div class="tarjeta-cuerpo">
-                <p class="tarjeta-categoria" data-i18n="projects.ceramic.category">Proyecto· Diplomado FAD, UNAM.</p>
+                <p class="tarjeta-categoria" data-i18n="projects.ceramic.category">Proyecto · Diplomado FAD, UNAM.</p>
                 <h3 data-i18n="projects.ceramic.title">Sitio del Taller de Cerámica FES Cuautitlán</h3>
                 <p data-i18n="projects.ceramic.text">Sitio web que facilita la inscripción, comparte la información del
                   taller y permite la venta de piezas. Incluye diseño UX/UI, identidad gráfica y fotografía de producto.
@@ -293,8 +293,7 @@
                   <li>JavaScript</li>
                 </ul>
                 <div class="enlaces">
-                  <!-- EDITA: enlace real (o borra la línea si no existe) -->
-                  <a class="enlace-flecha" href="https://www.ceramicafesc.com/" target="_blank"
+                  <a class="btn btn-brand" href="https://www.ceramicafesc.com/" target="_blank"
                     rel="noopener noreferrer" data-i18n="projects.link.site">Ver sitio</a>
                 </div>
               </div>
@@ -307,7 +306,8 @@
               <img class="tarjeta-imagen" src="img/apexiron_inicio.jpg"
                 alt="Tienda en línea Apex Iron de componentes de cómputo" width="800" height="500" loading="lazy">
               <div class="tarjeta-cuerpo">
-                <p class="tarjeta-categoria" data-i18n="projects.apex.category">Proyecto integrador · Bootcamp Generation Mx.
+                <p class="tarjeta-categoria" data-i18n="projects.apex.category">Proyecto integrador · Bootcamp
+                  Generation Mx.
                 </p>
                 <h3 data-i18n="projects.apex.title">Apex Iron, e-commerce de hardware</h3>
                 <p data-i18n="projects.apex.text">Tienda en línea de componentes de cómputo. Definí la guía de diseño y
@@ -325,10 +325,10 @@
                   <li>MySQL</li>
                 </ul>
                 <div class="enlaces">
-                  <a class="enlace-flecha" href="https://github.com/JesusPeralta0/Apex-Iron" target="_blank"
-                    rel="noopener noreferrer" data-i18n="projects.link.code">Ver código</a>
-                  <a class="enlace-flecha" href="https://apex-iron.carlosestrchz.me/" target="_blank"
+                  <a class="btn btn-brand" href="https://apex-iron.carlosestrchz.me/" target="_blank"
                     rel="noopener noreferrer" data-i18n="projects.link.site">Ver sitio</a>
+                  <a class="btn btn-outline-brand" href="https://github.com/JesusPeralta0/Apex-Iron" target="_blank"
+                    rel="noopener noreferrer" data-i18n="projects.link.code">Ver código</a>
                 </div>
               </div>
             </article>
@@ -337,8 +337,8 @@
           <!-- Proyecto 3: Hydra -->
           <div class="col-md-6 col-lg-4">
             <article class="tarjeta revelar" style="--retraso: .2s">
-              <img class="tarjeta-imagen" src="img/proyectos/hydra.webp"
-                alt="Landing page de Hydra, tienda deportiva de natación" width="800" height="500" loading="lazy">
+              <img class="tarjeta-imagen" src="img/hydra.png" alt="Landing page de Hydra, tienda deportiva de natación"
+                width="800" height="500" loading="lazy">
               <div class="tarjeta-cuerpo">
                 <p class="tarjeta-categoria" data-i18n="projects.hydra.category">Hackathon · Bootcamp Generation Mx.</p>
                 <h3 data-i18n="projects.hydra.title">Hydra, landing page de natación</h3>
@@ -351,9 +351,8 @@
                   <li>GitHub</li>
                 </ul>
                 <div class="enlaces">
-                  <!-- EDITA: enlaces reales -->
-                  <a class="enlace-flecha" href="#" target="_blank" rel="noopener noreferrer"
-                    data-i18n="projects.link.site">Ver sitio</a>
+                  <button type="button" class="btn btn-brand" data-bs-toggle="modal" data-bs-target="#visorVideo"
+                    data-i18n="projects.link.video">Ver video</button>
                 </div>
               </div>
             </article>
@@ -462,8 +461,7 @@
         <!-- EDITA: cambia alt y agrega o quita fotos copiando un bloque -->
         <div class="galeria">
           <button type="button" class="galeria-item revelar" data-bs-toggle="modal" data-bs-target="#visorFoto">
-            <img src="img/fotoproducto2.png" alt="Fotografía de producto 1" width="600" height="600"
-              loading="lazy">
+            <img src="img/fotoproducto2.png" alt="Fotografía de producto 1" width="600" height="600" loading="lazy">
           </button>
           <button type="button" class="galeria-item revelar" style="--retraso: .1s" data-bs-toggle="modal"
             data-bs-target="#visorFoto">
@@ -556,6 +554,17 @@
       </ul>
     </div>
   </footer>
+  <!-- Visor de video de Hydra (ventana modal de Bootstrap) -->
+<div class="modal fade" id="visorVideo" tabindex="-1" aria-labelledby="tituloVisorVideo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content visor">
+      <button type="button" class="btn-close visor-cerrar" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      <h2 id="tituloVisorVideo" class="visually-hidden" data-i18n="projects.hydra.video">Recorrido por la landing page de Hydra</h2>
+      <video id="videoHydra" controls playsinline preload="none" poster="img/proyectos/hydra.webp"
+        src="video/hydra.mp4"></video>
+    </div>
+  </div>
+</div>
 
   <!-- Visor de fotografías (ventana modal de Bootstrap) -->
   <div class="modal fade" id="visorFoto" tabindex="-1" aria-label="Visor de fotografía" aria-hidden="true">

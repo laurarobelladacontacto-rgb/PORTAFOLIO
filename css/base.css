@@ -93,10 +93,9 @@ h1, h2, h3, h4, h5, h6 {
 .tarjeta-categoria {
   font-size: 0.875rem;
   font-weight: 600;
-  color: color-mix(in srgb, var(--acento, var(--color-blue)) 80%, var(--color-ink));
+  color: var(--color-coral);
   margin-bottom: 0.25rem;
 }
-
 /* ---------- Etiquetas (chips) ---------- */
 .chips {
   display: flex;
@@ -125,12 +124,16 @@ h1, h2, h3, h4, h5, h6 {
   gap: 1rem;
   margin-top: 1.25rem;
 }
-
 .enlace-flecha {
+  display: inline-block;
+  padding: 0.6rem 1.35rem;
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-pill);
+  font-size: 1.0625rem;
   font-weight: 600;
   color: var(--color-ink);
   text-decoration: none;
-  transition: color var(--transition);
+  transition: background var(--transition), color var(--transition), transform var(--transition);
 }
 
 .enlace-flecha::after {
@@ -139,7 +142,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .enlace-flecha:hover,
 .enlace-flecha:focus-visible {
-  color: var(--color-blue);
+  background: var(--color-ink);
+  color: var(--color-cream);
+  transform: translateY(-2px);
 }
 
 /* ---------- Redes (hero, contacto y footer) ---------- */
@@ -195,8 +200,9 @@ h1, h2, h3, h4, h5, h6 {
     transition: none;
   }
 
-  .tarjeta:hover,
-  .social-list a:hover {
+   .tarjeta:hover,
+  .social-list a:hover,
+  .enlace-flecha:hover {
     transform: none;
   }
 }

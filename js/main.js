@@ -172,3 +172,18 @@ visorFoto.addEventListener('show.bs.modal', (evento) => {
    4. AÑO DEL FOOTER
    ============================================ */
 document.getElementById('anio').textContent = new Date().getFullYear();
+
+/* Video de Hydra: se reproduce al abrir la ventana y se pausa al cerrarla */
+const ventanaVideo = document.getElementById('visorVideo');
+const videoHydra = document.getElementById('videoHydra');
+
+if (ventanaVideo && videoHydra) {
+  ventanaVideo.addEventListener('shown.bs.modal', () => {
+    videoHydra.play().catch(() => {});
+  });
+
+  ventanaVideo.addEventListener('hidden.bs.modal', () => {
+    videoHydra.pause();
+    videoHydra.currentTime = 0;
+  });
+}
