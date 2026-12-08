@@ -7,24 +7,29 @@
   text-align: center;
   background: var(--color-coral-soft);
   border-radius: calc(var(--radius-card) * 1.5);
+  box-shadow: var(--shadow-soft);
 }
 
 .contacto-titulo {
-  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.25;
 }
 
 .contacto-titulo .font-accent {
   display: block;
+  margin-top: 0.35rem;
   color: var(--color-blue);
-  font-size: 1.1em;
+  font-size: 1.05em;
+  line-height: 1.5;
 }
 
 .contacto-texto {
-  max-width: 34rem;
-  margin: 1rem auto 2rem;
-  font-size: 1.125rem;
+  max-width: 46rem;
+  margin: 1.25rem auto 2rem;
+  font-size: clamp(1.45rem, 2.8vw, 2.25rem);
+  line-height: 1.35;
+  
 }
 
 .contacto-botones {

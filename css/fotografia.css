@@ -4,8 +4,17 @@
 
 .galeria {
   display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  max-width: 58rem;
+  margin-inline: auto;
+}
+
+/* Escritorio: 3 fotos arriba (cerámica) y 3 abajo (oscuras), centradas */
+@media (min-width: 768px) {
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .galeria-item {
@@ -36,10 +45,20 @@
 .visor {
   background: transparent;
   border: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .visor img {
+  display: block;
+  width: auto;
+  max-width: min(90vw, 34rem);
+  max-height: 75vh;
+  object-fit: contain;
+  margin: 0 auto;
   border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
 }
 
 .visor-cerrar {
