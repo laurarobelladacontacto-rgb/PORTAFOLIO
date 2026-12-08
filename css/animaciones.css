@@ -1,0 +1,60 @@
+
+/* ==========================================
+   ANIMACIONES GENERALES - ELVIA STUDIO
+========================================== */
+
+/* 1. ANIMACIÓN DE APARICIÓN */
+
+@keyframes revelarEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 2. ELEMENTOS ANTES DE APARECER */
+
+.js-animaciones .revelar {
+    opacity: 0;
+}
+
+/* 3. ACTIVACIÓN DE LA ANIMACIÓN */
+
+.js-animaciones .revelar.is-visible {
+    animation-name: revelarEntrada;
+    animation-duration: 0.8s;
+    animation-timing-function: ease-out;
+    animation-delay: var(--retraso, 0s);
+    animation-fill-mode: both;
+}
+
+/* 4. MOVIMIENTO SUAVE EN TARJETAS */
+
+.tarjeta {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+}
+
+/* 5. ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .js-animaciones .revelar,
+    .js-animaciones .revelar.is-visible {
+        opacity: 1;
+        animation: none !important;
+        transform: none;
+    }
+
+    .tarjeta {
+        transition: none;
+    }
+}
