@@ -37,11 +37,18 @@
   <link rel="stylesheet" href="css/contacto.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/animaciones.css">
+
+
+  <!-- Etiquetas Open Graph, controlan la vista previa que aparece al compartir el enlace  -->
+  <meta property="og:title" content="Elvia Studio | Diseño y desarrollo web">
+  <meta property="og:description" content="Portafolio de Elvia Robellada: UI/UX, front end y fotografía.">
+  <meta property="og:image" content="https://elviastudio.com/img/og-portada.jpg">
+  <meta property="og:url" content="https://elviastudio.com/">
 </head>
 
 <body>
 
-  <!-- ===== NAVBAR ===== -->
+  <!--  NAVBAR  -->
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg container" aria-label="Navegación principal">
 
@@ -76,12 +83,12 @@
 
   <main>
 
-    <!-- ===== HERO ===== -->
+    <!-- HERO  -->
     <section id="top" class="hero">
       <div class="container">
         <div class="row align-items-center gy-5">
 
-          <div class="col-lg-6 hero-texto revelar">
+          <div class="col-lg-6 hero-texto ">
             <p class="hero-eyebrow" data-i18n="hero.eyebrow">Diseño · Desarrollo web · Fotografía</p>
 
             <h1 class="hero-title">
@@ -117,7 +124,7 @@
           </div>
 
           <div class="col-lg-6">
-            <div class="hero-visual revelar">
+            <div class="hero-visual ">
               <img class="hero-photo" src="img/hero_foto.webp" alt="Retrato de Elvia Robellada" width="1200"
                 height="1500" fetchpriority="high">
             </div>
@@ -127,7 +134,7 @@
       </div>
     </section>
 
-    <!-- ===== SOBRE MÍ ===== -->
+    <!--  SOBRE MÍ  -->
     <section id="about" class="seccion">
       <div class="container">
         <div class="sobre-mi-panel revelar">
@@ -184,7 +191,7 @@
     </section>
 
 
-    <!-- ===== SERVICIOS ===== -->
+    <!--  SERVICIOS  -->
     <section id="services" class="seccion seccion--azul">
       <div class="container">
         <p class="seccion-etiqueta" data-i18n="services.eyebrow">Servicios</p>
@@ -194,7 +201,7 @@
         </h2>
         <div class="servicios-mosaico">
 
-          <!-- 01 Identidad gráfica -->
+          <!-- 1 Identidad gráfica -->
           <article class="tarjeta servicio servicio--amarillo servicio--identidad revelar">
             <div class="servicio-imagen">
               <img src="img/identidad_marca.png"
@@ -212,7 +219,7 @@
             </div>
           </article>
 
-          <!-- 02 Diseño UX/UI -->
+          <!-- 2 Diseño UX/UI -->
           <article class="tarjeta servicio servicio--coral servicio--ux revelar" style="--retraso: .1s">
             <div class="servicio-imagen">
               <img src="img/wireframe.png" alt="Wireframe en Figma del sitio del Taller de Cerámica" loading="lazy">
@@ -228,7 +235,7 @@
             </div>
           </article>
 
-          <!-- 03 Desarrollo front end -->
+          <!-- 3 Desarrollo front end -->
           <article class="tarjeta servicio servicio--azul servicio--frontend revelar" style="--retraso: .2s">
             <div class="servicio-imagen">
               <img src="img/frontend_1.png" alt="versión móvil sitio cerámica FES-C" loading="lazy">
@@ -244,7 +251,7 @@
             </div>
           </article>
 
-          <!-- 04 Fotografía de producto -->
+          <!-- 4 Fotografía de producto -->
           <article class="tarjeta servicio servicio--naranja servicio--fotografia revelar" style="--retraso: .3s">
             <div class="servicio-imagen">
               <img src="img/fotoproducto.png" alt="Manos modelando arcilla junto a herramientas de cerámica"
@@ -265,7 +272,7 @@
       </div>
     </section>
 
-    <!-- ===== PROYECTOS ===== -->
+    <!--  PROYECTOS  -->
     <section id="projects" class="seccion seccion--coral">
       <div class="container">
         <p class="seccion-etiqueta" data-i18n="projects.eyebrow">Proyectos</p>
@@ -311,7 +318,8 @@
               <img class="tarjeta-imagen tarjeta-imagen--completa" src="img/apexiron_inicio.jpg"
                 alt="Tienda en línea Apex Iron de componentes de cómputo" width="800" height="500" loading="lazy">
               <div class="tarjeta-cuerpo">
-                <p class="tarjeta-categoria" data-i18n="projects.apex.category">Proyecto integrador · Bootcamp
+                <p class="tarjeta-categoria" data-i18n="projects.apex.category">Proyecto integrador · Bootcamp Java Full
+                  Stack
                   Generation Mx.
                 </p>
                 <h3 data-i18n="projects.apex.title">Apex Iron, e-commerce de hardware</h3>
@@ -367,7 +375,7 @@
       </div>
     </section>
 
-    <!-- ===== DISEÑO ===== -->
+    <!--  DISEÑO -->
     <section id="design" class="seccion seccion--naranja">
       <div class="container">
         <p class="seccion-etiqueta" data-i18n="design.eyebrow">Diseño</p>
@@ -408,7 +416,7 @@
                 alt="Señalética del Taller de Cerámica" width="800" height="500" loading="lazy">
               <div class="tarjeta-cuerpo">
                 <h3>Taller de Cerámica FES Cuautitlán</h3>
-                <p data-i18n="design.omoyal.text">Diseño de Manual Señalético para uso seguro de herramientas y del
+                <p data-i18n="design.ceramic.title">Diseño de Manual Señalético para uso seguro de herramientas y del
                   espacio de trabajo.</p>
                 <ul class="chips">
                   <li data-i18n="chip.signage">Señalética</li>
@@ -454,7 +462,7 @@
       </div>
     </section>
 
-    <!-- ===== FOTOGRAFÍA ===== -->
+    <!-- FOTOGRAFÍA  -->
     <section id="photography" class="seccion seccion--amarillo">
       <div class="container">
         <p class="seccion-etiqueta" data-i18n="photo.eyebrow">Fotografía</p>
@@ -496,11 +504,11 @@
               loading="lazy">
           </button>
         </div>
-      
+
       </div>
     </section>
 
-    <!-- ===== CONTACTO ===== -->
+    <!--  CONTACTO  -->
     <section id="contact" class="seccion">
       <div class="container">
         <div class="contacto-panel revelar">
@@ -550,14 +558,14 @@
           <p class="contacto-correo-abajo">
             <a href="mailto:contacto@elviastudio.com">contacto@elviastudio.com</a>
           </p>
-          
+
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ===== FOOTER ===== -->
+  <!--  FOOTER -->
   <footer class="footer">
     <div class="container footer-contenido justify-content-center">
       <p>© <span id="anio">2026</span> Elvia Studio. <span data-i18n="footer.rights">Todos los derechos
@@ -572,8 +580,7 @@
         <button type="button" class="btn-close visor-cerrar" data-bs-dismiss="modal" aria-label="Cerrar"></button>
         <h2 id="tituloVisorVideo" class="visually-hidden" data-i18n="projects.hydra.video">Recorrido por la landing page
           de Hydra</h2>
-        <video id="videoHydra" controls playsinline preload="none" poster="img/proyectos/hydra.webp"
-          src="video/hydra.mp4"></video>
+        <video id="videoHydra" controls playsinline preload="none" poster="img/hydra.png" src="video/hydra.mp4"></video>
       </div>
     </div>
   </div>
@@ -583,7 +590,7 @@
     <div class="modal-dialog modal-dialog-centered modal-lg">
       <div class="modal-content visor">
         <button type="button" class="btn-close visor-cerrar" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-        <img id="visorImagen" class="img-fluid" src="" alt="">
+        <img id="visorImagen" class="img-fluid"  alt="">
       </div>
     </div>
   </div>

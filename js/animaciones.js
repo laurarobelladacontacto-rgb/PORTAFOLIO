@@ -1,7 +1,7 @@
 
-/* ==========================================
+/* 
    ANIMACIONES GENERALES - ELVIA STUDIO
-========================================== */
+ */
 
 document.addEventListener("DOMContentLoaded", () => {
 

@@ -1,47 +1,77 @@
 
-/* ==========================================
+/* 
    ANIMACIONES GENERALES - ELVIA STUDIO
-========================================== */
+ */
 
-/* 1. ANIMACIÓN DE APARICIÓN */
 
-@keyframes revelarEntrada {
-    from {
-        opacity: 0;
-        transform: translateY(40px);
-    }
+/* ---------- 1 HERO ---------- */
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.hero-texto {
+    animation: heroEnfocar 0.9s ease-out backwards;
 }
 
-/* 2. ELEMENTOS ANTES DE APARECER */
+.hero-photo {
+    animation: heroRevelar 1.2s cubic-bezier(0.77, 0, 0.18, 1) backwards;
+}
+
+.hero-title .font-accent {
+    animation: heroEscribir 1.1s ease-in-out 0.8s backwards;
+}
+
+@keyframes heroEnfocar {
+    from { opacity: 0; filter: blur(14px); scale: 1.03; }
+}
+
+@keyframes heroRevelar {
+    from { clip-path: inset(100% 0 0 0); scale: 1.12; }
+    to   { clip-path: inset(0 0 0 0); scale: 1; }
+}
+
+@keyframes heroEscribir {
+    from { clip-path: inset(-40% 100% -40% -10%); }
+    to   { clip-path: inset(-40% -10% -40% -10%); }
+}
+
+/* ---------- 2. APARICIÓN AL HACER SCROLL ---------- */
 
 .js-animaciones .revelar {
     opacity: 0;
 }
 
-/* 3. ACTIVACIÓN DE LA ANIMACIÓN */
-
 .js-animaciones .revelar.is-visible {
-    animation-name: revelarEntrada;
-    animation-duration: 0.8s;
-    animation-timing-function: ease-out;
-    animation-delay: var(--retraso, 0s);
-    animation-fill-mode: both;
+    opacity: 1;
+    /* "backwards" libera el transform al terminar, así funciona el hover */
+    animation: revelarEntrada 0.8s ease-out var(--retraso, 0s) backwards;
 }
 
-/* 4. MOVIMIENTO SUAVE EN TARJETAS */
+@keyframes revelarEntrada {
+    from { opacity: 0; transform: translateY(40px); }
+}
+
+/* ---------- 3. HOVER EN TARJETAS ---------- */
 
 .tarjeta {
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .tarjeta:hover {
     transform: translateY(-6px);
 }
 
+/* ---------- 4. ACCESIBILIDAD ---------- 
 
+@media (prefers-reduced-motion: reduce) {
+    .js-animaciones .revelar,
+    .js-animaciones .revelar.is-visible {
+        opacity: 1;
+        animation: none;
+    }
+
+    .tarjeta {
+        transition: none;
+    }
+
+    .tarjeta:hover {
+        transform: none;
+    }
+}*/

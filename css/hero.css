@@ -1,10 +1,10 @@
-/* ============================================
+/* 
    HERO: portada y foto en arco
-   ============================================ */
+*/
 
 .hero {
   padding: 1rem 0 2rem;
-  overflow-x: clip; /* evita scroll horizontal por los círculos decorativos */
+  overflow-x: clip; /* evita scroll horizontal por los circulos decorativos */
 }
 
 
@@ -57,7 +57,7 @@
   margin-inline: auto;
 }
 
-/* Círculo grande amarillo, translúcido */
+/* Círculo grande amarillo, translucido */
 .hero-visual::before {
   content: "";
   position: absolute;
