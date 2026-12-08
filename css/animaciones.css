@@ -44,17 +44,4 @@
     transform: translateY(-6px);
 }
 
-/* 5. ACCESIBILIDAD */
 
-@media (prefers-reduced-motion: reduce) {
-    .js-animaciones .revelar,
-    .js-animaciones .revelar.is-visible {
-        opacity: 1;
-        animation: none !important;
-        transform: none;
-    }
-
-    .tarjeta {
-        transition: none;
-    }
-}
